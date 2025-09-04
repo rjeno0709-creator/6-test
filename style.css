@@ -1,0 +1,184 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #CD5D5D;
+
+}
+
+.zagolovok {
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 64px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #FFFFFF;
+}
+
+span {
+    color: #F8FD0D;
+}
+
+.Logo {
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 40px;
+    margin-top: 47px;
+
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+a {
+    margin-left: 101px;
+    margin-top: 63px;
+
+}
+
+
+.div1 {
+    width: 300px;
+    height: 300px;
+    background: #010101;
+
+
+}
+
+.img1 {
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+
+}
+
+p {
+    color: white;
+    font-family: Inter;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 13px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+h3 {
+    color: white;
+    font-family: Inter;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+
+}
+
+.flex {
+    margin-top: 18px;
+
+}
+
+.div2 {
+    width: 300px;
+    height: 300px;
+    background: #010101;
+
+
+}
+
+.img2 {
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+
+}
+
+.div3 {
+    width: 300px;
+    height: 300px;
+    background: #010101;
+
+
+}
+
+.img3 {
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+
+}
+
+.row1 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 23px;
+}
+
+.row2 {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 99px;
+   margin-bottom: 151px;
+}
+
+.div4 {
+    width: 300px;
+    height: 300px;
+    background: #010101;
+
+
+}
+
+.img4 {
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+
+}
+
+.div5 {
+    width: 300px;
+    height: 300px;
+    background: #010101;
+
+
+}
+
+.img5 {
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+
+}
+
+.div6 {
+    width: 300px;
+    height: 300px;
+    background: #010101;
+
+
+}
+
+.img6 {
+    width: 300px;
+    height: 140px;
+    object-fit: cover;
+
+}
+
+
